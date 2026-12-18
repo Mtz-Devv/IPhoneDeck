@@ -1,0 +1,489 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* ProtocolModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* ProtocolModels.swift */; };
+		B00000020000000000000001 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000001 /* KeychainStore.swift */; };
+		B00000030000000000000001 /* ClientCryptoSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000030000000000000001 /* ClientCryptoSession.swift */; };
+		B00000040000000000000001 /* BonjourBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000040000000000000001 /* BonjourBrowser.swift */; };
+		B00000050000000000000001 /* iPhoneDeckClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000050000000000000001 /* iPhoneDeckClient.swift */; };
+		B00000060000000000000001 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000060000000000000001 /* WeatherService.swift */; };
+		B00000070000000000000001 /* MarketTickerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000070000000000000001 /* MarketTickerService.swift */; };
+		B00000080000000000000001 /* iPhoneDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000080000000000000001 /* iPhoneDeckApp.swift */; };
+		B00000090000000000000001 /* iPhoneDeckViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000090000000000000001 /* iPhoneDeckViewModel.swift */; };
+		B00000100000000000000001 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000100000000000000001 /* RootView.swift */; };
+		B00000110000000000000001 /* OledTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000110000000000000001 /* OledTheme.swift */; };
+		B00000120000000000000001 /* NavigationRailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000120000000000000001 /* NavigationRailView.swift */; };
+		B00000130000000000000001 /* DeskCommandCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000130000000000000001 /* DeskCommandCenterView.swift */; };
+		B00000140000000000000001 /* PairingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000140000000000000001 /* PairingOverlayView.swift */; };
+		B00000150000000000000001 /* StandByDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000150000000000000001 /* StandByDashboardView.swift */; };
+		B00000160000000000000001 /* StreamDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000160000000000000001 /* StreamDeckView.swift */; };
+		B00000170000000000000001 /* MediaNotifView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000170000000000000001 /* MediaNotifView.swift */; };
+		B00000180000000000000001 /* NightModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000180000000000000001 /* NightModeView.swift */; };
+		B00000190000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000190000000000000001 /* Assets.xcassets */; };
+		B00000200000000000000001 /* iPhoneDeckProtocolCryptoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000200000000000000001 /* iPhoneDeckProtocolCryptoTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D00000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T00000010000000000000001;
+			remoteInfo = iPhoneDeck;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F00000010000000000000001 /* ProtocolModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolModels.swift; sourceTree = "<group>"; };
+		F00000020000000000000001 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		F00000030000000000000001 /* ClientCryptoSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientCryptoSession.swift; sourceTree = "<group>"; };
+		F00000040000000000000001 /* BonjourBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonjourBrowser.swift; sourceTree = "<group>"; };
+		F00000050000000000000001 /* iPhoneDeckClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneDeckClient.swift; sourceTree = "<group>"; };
+		F00000060000000000000001 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		F00000070000000000000001 /* MarketTickerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketTickerService.swift; sourceTree = "<group>"; };
+		F00000080000000000000001 /* iPhoneDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneDeckApp.swift; sourceTree = "<group>"; };
+		F00000090000000000000001 /* iPhoneDeckViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneDeckViewModel.swift; sourceTree = "<group>"; };
+		F00000100000000000000001 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F00000110000000000000001 /* OledTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OledTheme.swift; sourceTree = "<group>"; };
+		F00000120000000000000001 /* NavigationRailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationRailView.swift; sourceTree = "<group>"; };
+		F00000130000000000000001 /* DeskCommandCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskCommandCenterView.swift; sourceTree = "<group>"; };
+		F00000140000000000000001 /* PairingOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingOverlayView.swift; sourceTree = "<group>"; };
+		F00000150000000000000001 /* StandByDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandByDashboardView.swift; sourceTree = "<group>"; };
+		F00000160000000000000001 /* StreamDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamDeckView.swift; sourceTree = "<group>"; };
+		F00000170000000000000001 /* MediaNotifView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaNotifView.swift; sourceTree = "<group>"; };
+		F00000180000000000000001 /* NightModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightModeView.swift; sourceTree = "<group>"; };
+		F00000190000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000200000000000000001 /* iPhoneDeckProtocolCryptoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneDeckProtocolCryptoTests.swift; sourceTree = "<group>"; };
+		F00000210000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		P00000010000000000000001 /* iPhoneDeck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iPhoneDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P00000020000000000000001 /* iPhoneDeckTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iPhoneDeckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E00000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000020000000000000001 /* iPhoneDeck */,
+				G00000110000000000000001 /* iPhoneDeckTests */,
+				G00000120000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000020000000000000001 /* iPhoneDeck */ = {
+			isa = PBXGroup;
+			children = (
+				G00000030000000000000001 /* App */,
+				G00000040000000000000001 /* Models */,
+				G00000050000000000000001 /* Security */,
+				G00000060000000000000001 /* Network */,
+				G00000070000000000000001 /* Data */,
+				G00000080000000000000001 /* UI */,
+				F00000190000000000000001 /* Assets.xcassets */,
+				F00000210000000000000001 /* Info.plist */,
+			);
+			path = iPhoneDeck;
+			sourceTree = "<group>";
+		};
+		G00000030000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F00000080000000000000001 /* iPhoneDeckApp.swift */,
+				F00000090000000000000001 /* iPhoneDeckViewModel.swift */,
+				F00000100000000000000001 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G00000040000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000001 /* ProtocolModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00000050000000000000001 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				F00000020000000000000001 /* KeychainStore.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		G00000060000000000000001 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				F00000030000000000000001 /* ClientCryptoSession.swift */,
+				F00000040000000000000001 /* BonjourBrowser.swift */,
+				F00000050000000000000001 /* iPhoneDeckClient.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		G00000070000000000000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F00000060000000000000001 /* WeatherService.swift */,
+				F00000070000000000000001 /* MarketTickerService.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		G00000080000000000000001 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				G00000090000000000000001 /* Theme */,
+				G00000100000000000000001 /* Components */,
+				G00000130000000000000001 /* Screens */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		G00000090000000000000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				F00000110000000000000001 /* OledTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		G00000100000000000000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F00000120000000000000001 /* NavigationRailView.swift */,
+				F00000130000000000000001 /* DeskCommandCenterView.swift */,
+				F00000140000000000000001 /* PairingOverlayView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G00000130000000000000001 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				F00000150000000000000001 /* StandByDashboardView.swift */,
+				F00000160000000000000001 /* StreamDeckView.swift */,
+				F00000170000000000000001 /* MediaNotifView.swift */,
+				F00000180000000000000001 /* NightModeView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		G00000110000000000000001 /* iPhoneDeckTests */ = {
+			isa = PBXGroup;
+			children = (
+				F00000200000000000000001 /* iPhoneDeckProtocolCryptoTests.swift */,
+			);
+			path = iPhoneDeckTests;
+			sourceTree = "<group>";
+		};
+		G00000120000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P00000010000000000000001 /* iPhoneDeck.app */,
+				P00000020000000000000001 /* iPhoneDeckTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000010000000000000001 /* iPhoneDeck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000020000000000000001 /* Build configuration list for PBXNativeTarget "iPhoneDeck" */;
+			buildPhases = (
+				S00000010000000000000001 /* Sources */,
+				E00000010000000000000001 /* Frameworks */,
+				R00000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iPhoneDeck;
+			productName = iPhoneDeck;
+			productReference = P00000010000000000000001 /* iPhoneDeck.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T00000020000000000000001 /* iPhoneDeckTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000030000000000000001 /* Build configuration list for PBXNativeTarget "iPhoneDeckTests" */;
+			buildPhases = (
+				S00000020000000000000001 /* Sources */,
+				E00000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D00000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = iPhoneDeckTests;
+			productName = iPhoneDeckTests;
+			productReference = P00000020000000000000001 /* iPhoneDeckTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T00000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					T00000020000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = T00000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = C00000010000000000000001 /* Build configuration list for PBXProject "iPhoneDeck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				en,
+				Base,
+			);
+			mainGroup = G00000010000000000000001;
+			productRefGroup = G00000120000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000010000000000000001 /* iPhoneDeck */,
+				T00000020000000000000001 /* iPhoneDeckTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000190000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* ProtocolModels.swift in Sources */,
+				B00000020000000000000001 /* KeychainStore.swift in Sources */,
+				B00000030000000000000001 /* ClientCryptoSession.swift in Sources */,
+				B00000040000000000000001 /* BonjourBrowser.swift in Sources */,
+				B00000050000000000000001 /* iPhoneDeckClient.swift in Sources */,
+				B00000060000000000000001 /* WeatherService.swift in Sources */,
+				B00000070000000000000001 /* MarketTickerService.swift in Sources */,
+				B00000080000000000000001 /* iPhoneDeckApp.swift in Sources */,
+				B00000090000000000000001 /* iPhoneDeckViewModel.swift in Sources */,
+				B00000100000000000000001 /* RootView.swift in Sources */,
+				B00000110000000000000001 /* OledTheme.swift in Sources */,
+				B00000120000000000000001 /* NavigationRailView.swift in Sources */,
+				B00000130000000000000001 /* DeskCommandCenterView.swift in Sources */,
+				B00000140000000000000001 /* PairingOverlayView.swift in Sources */,
+				B00000150000000000000001 /* StandByDashboardView.swift in Sources */,
+				B00000160000000000000001 /* StreamDeckView.swift in Sources */,
+				B00000170000000000000001 /* MediaNotifView.swift in Sources */,
+				B00000180000000000000001 /* NightModeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S00000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000200000000000000001 /* iPhoneDeckProtocolCryptoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T00000010000000000000001 /* iPhoneDeck */;
+			targetProxy = D00000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		X00000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		X00000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		X00000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhoneDeck/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.iphonedeck.ios-client;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		X00000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhoneDeck/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.iphonedeck.ios-client;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		X00000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.iphonedeck.ios-clientTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPhoneDeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iPhoneDeck";
+			};
+			name = Debug;
+		};
+		X00000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.iphonedeck.ios-clientTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPhoneDeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iPhoneDeck";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000010000000000000001 /* Build configuration list for PBXProject "iPhoneDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000010000000000000001 /* Debug */,
+				X00000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000020000000000000001 /* Build configuration list for PBXNativeTarget "iPhoneDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000030000000000000001 /* Debug */,
+				X00000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000030000000000000001 /* Build configuration list for PBXNativeTarget "iPhoneDeckTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000050000000000000001 /* Debug */,
+				X00000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}

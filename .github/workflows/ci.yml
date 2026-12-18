@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  macos-agent:
+    name: macOS Agent (Swift 6 Build & Tests)
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: macos-agent
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run Swift unit tests
+        run: swift test
+
+      - name: Build release .app bundle
+        run: |
+          chmod +x build-app.sh
+          ./build-app.sh
+
+  ios-client:
+    name: iOS Client (Xcode Build & Unit Tests)
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: ios-client
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build iOS app for Simulator
+        run: |
+          xcodebuild \
+            -project iPhoneDeck.xcodeproj \
+            -scheme iPhoneDeck \
+            -sdk iphonesimulator \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO \
+            build

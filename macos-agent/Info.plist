@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>es</string>
+    <key>CFBundleExecutable</key>
+    <string>iPhoneDeckAgent</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>dev.iphonedeck.macos-agent</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>iPhoneDeck Agent</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>iPhoneDeck usa la red local y Bonjour para conectarse de forma cifrada con tu iPhone por Wi-Fi.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_iphonedeck._tcp</string>
+    </array>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>iPhoneDeck necesita controlar Spotify, Apple Music y Terminal mediante AppleEvents.</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 iPhoneDeck</string>
+</dict>
+</plist>

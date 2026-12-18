@@ -1,0 +1,30 @@
+# OS & Editors
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Swift / macOS / Xcode
+macos-agent/.build/
+macos-agent/.swiftpm/
+macos-agent/Package.resolved
+macos-agent/DerivedData/
+*.app/
+*.dSYM.zip
+*.dSYM
+ios-client/build/
+ios-client/DerivedData/
+ios-client/*.xcodeproj/xcuserdata/
+ios-client/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios-client/*.xcworkspace/xcuserdata/
+*.ipa
+*.mobileprovision
+
+# Runtime / Local Secrets
+*.log
+auth.json
+tokens.json
